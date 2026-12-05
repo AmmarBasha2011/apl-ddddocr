@@ -1,0 +1,20 @@
+{
+  "name": "ddddocr",
+  "package": "ddddocr",
+  "version": "1.0.0",
+  "title": "مكتبة ddddocr — مكتبة ddddocr للغة APL للغة APL",
+  "description": "مكتبة ddddocr للغة APL. كلمات عربية للغة APL تلف حزمة ddddocr.",
+  "entry": "ddddocr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ddddocr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ddddocr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ddddocr"
+}
